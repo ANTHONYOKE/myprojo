@@ -1,0 +1,26 @@
+
+<!doctype html>
+{% load static %}
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="{% static 'css/style.css' %}">
+    <meta charset="UTF-8">
+    <meta name="viewport"
+          content="width=device-width, user-scalable=no, initial-scale=1.0, maximum-scale=1.0, minimum-scale=1.0">
+    <meta http-equiv="X-UA-Compatible" content="ie=edge">
+    <title>This is our homepage</title>
+</head>
+<body>
+<nav>
+<a href="{% url 'home'%}">home</a>
+<a href="{% url 'aboutus'%}">about</a>
+<a href="{% url 'contact'%}">contact</a>
+<a href="{% url 'services'%}">Services</a>
+<a href="{% url 'gallery'%}">gallery</a>
+</nav>
+
+<h2>This is our homepage</h2>
+<p><span>Welcome to our website!The website is specifically for Catholism faith,have you ever asked yourself questions concerning the Catholic Church?then you are in the right truck!Have you ever asked yourself about the blessed virgin Mary?Did you that she has alot of names in the Catholic Church?<br>Did you what a mass is?Did you the importance of celebrating the holy mass?If you are interested to knowing all these just know 5that you are on the right place,have you also ever wondered why we have saints and what are the works of a saint,in this website,we are going to show you the difference between traditional saints and modern saints,we are also going to show the way in which you can live holy lives!<br>Many of us clearly understand that Jesus came to die for our sins,this is the best thing to believe ever and through this website we are going to show you what you are supposed to do in order to go to Heaven.There are alot of hidden secrets in the Catholic Church did you ever know that?These are one of the major things that make the Catholic Church unique from other churches!<b>This website is also helpful since we are going to teach you theology and philosophy,these are the main courses that someone who wants to become religious take,have you ever wondered why they take these courses?We shall teach you what normally entails in these courses in order for you to become knowledgeable and always endervour not  to make wise decisions in life</b></span></p>
+<img src="{% static 'images/image6000.jpg' %} " alt="index.html"height="250" width="250">
+</body>
+</html>
